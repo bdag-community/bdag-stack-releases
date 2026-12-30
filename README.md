@@ -4,6 +4,16 @@ This repository hosts releases and corresponding source for the BDAG community
 stack. Release assets include their source references, checksums and
 third-party license notices.
 
+## Stack v0.3.0 RC1 under review
+
+[Linux AMD64 candidate and verification guide](candidates/v0.3.0-rc1/README.md) · [Changes since v0.2.0 RC3](candidates/v0.3.0-rc1/CHANGELOG.md)
+
+RC1 adds verified FractalSync transfers, recovery with older peers and optional
+incremental LiveSeal backups. The candidate targets Mainnet 1404. Use the
+[Releases page](https://github.com/bdag-community/bdag-stack-releases/releases)
+to check which builds have been published. Existing RC3 operators should read
+the persistence checks in the guide before stopping their node.
+
 ## Community update — Stack v0.1.3
 
 The BDAG Community Stack v0.1.3 removes the previous cutoff that could prevent
